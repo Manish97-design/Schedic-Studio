@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+/*
+ * Schedic Studio design tokens.
+ * The default Tailwind palette is removed on purpose: only brand colours exist,
+ * so a stray `bg-blue-500` simply will not compile to anything.
+ * Hard rule: flat backgrounds only. No glows, blobs or gradients.
+ */
+@theme {
+  --color-*: initial;
+  --color-cream: #f3ede1;
+  --color-charcoal: #2a2a2a;
+  --color-charcoal-2: #333333;
+  --color-ink: #121212;
+  --color-orange: #ff6b1a;
+  --color-orange-text: #b4470a; /* orange text/icons on cream only */
+  --color-white: #ffffff;
+  --color-ink-body: #4a4642; /* body text on cream */
+  --color-ink-label: #6b655e; /* labels on cream */
+
+  --font-*: initial;
+  --font-display: var(--font-michroma), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-space-mono), ui-monospace, monospace;
+
+  --breakpoint-*: initial;
+  --breakpoint-xs: 24.375rem; /* 390 */
+  --breakpoint-md: 48rem; /* 768 */
+  --breakpoint-lg: 64rem; /* 1024 */
+  --breakpoint-xl: 90rem; /* 1440 */
+
+  --text-h1: clamp(34px, 4.2vw, 56px);
+  --text-h1--line-height: 1.18;
+  --text-h2: clamp(26px, 3vw, 40px);
+  --text-h2--line-height: 1.2;
+  --text-label: 12px;
+  --text-label--letter-spacing: 0.2em;
+
+  --radius-card: 24px;
+  --radius-panel: 36px;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Layout helpers */
+@utility site-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  @media (min-width: 48rem) {
+    padding-inline: 40px;
+  }
+}
+
+@utility section-pad {
+  padding-block: 80px;
+  @media (min-width: 48rem) {
+    padding-block: 128px;
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+@layer base {
+  html {
+    background: var(--color-cream);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-orange);
+    color: var(--color-ink);
+  }
+
+  /*
+   * Focus ring: 2px orange outline, 3px offset.
+   * On cream the darker orange is used so the ring meets 3:1 non-text contrast.
+   */
+  :focus-visible {
+    outline: 2px solid var(--color-orange-text);
+    outline-offset: 3px;
+  }
+  [data-theme="dark"] :focus-visible,
+  [data-theme="orange"] :focus-visible {
+    outline-color: var(--color-orange);
+  }
+  [data-theme="orange"] :focus-visible {
+    outline-color: var(--color-ink);
+  }
+
+  /* Custom cursor hides the native one only where it is active */
+  html.has-custom-cursor,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button {
+    cursor: none;
+  }
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select {
+    cursor: auto;
+  }
+}
+
+/* Lenis (from lenis/dist/lenis.css, not exported by the package) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  z-index: 100;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-weight: 600;
+  transform: translateY(-200%);
+  transition: transform 0.25s var(--ease-out);
+}
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

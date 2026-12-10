@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Schedic Studio Cream hero, charcoal body</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#2A2A2A}
+a{color:#F3EDE1;text-decoration:none}a:hover{color:#FF6B1A}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes unspin{to{transform:translate(-50%,-50%) rotate(-360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(243,237,225,.16);animation:spin linear infinite}
+.node{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);animation:unspin linear infinite;white-space:nowrap}
+.r1,.r1 .node{animation-duration:60s}.r2,.r2 .node{animation-duration:44s}.r3,.r3 .node{animation-duration:30s}
+.a1{animation:up .7s both}.a2{animation:up .7s .12s both}.a3{animation:up .7s .24s both}
+.pt{transition:background .3s}.pt:hover{background:#313131}
+@media (max-width:1000px){.split{flex-direction:column !important}.h1{font-size:56px !important}.mid{display:none !important}.orb{transform:scale(.6)}.four{grid-template-columns:1fr 1fr !important}}
+.cd{transition:transform .4s cubic-bezier(.2,.8,.2,1)}.cd:hover{transform:translateY(-6px)}
+@keyframes pulse{0%{left:-20%}100%{left:100%}}
+.wire{position:relative;overflow:hidden}.wire::after{content:"";position:absolute;top:-1px;bottom:-1px;width:20%;background:#FF6B1A;animation:pulse 2.4s linear infinite}
+@media (max-width:1000px){.svc{grid-template-columns:1fr !important}.svc>*{grid-column:auto !important}.flow{flex-direction:column !important;align-items:flex-start !important}.flow .wire{width:1px !important;height:24px !important;flex:none !important;margin-left:40px}.steps{grid-template-columns:1fr 1fr !important}}
+.lt a{color:#121212}.lt a:hover{color:#B4470A}
+@keyframes hl{0%,15%{background:#FF6B1A;color:#121212;border-color:#FF6B1A;transform:scale(1.08)}21%,100%{background:#F3EDE1;color:#121212;border-color:rgba(18,18,18,.3);transform:scale(1)}}
+.hl{display:inline-block;border:1px solid rgba(18,18,18,.3);background:#F3EDE1;color:#121212;border-radius:999px;animation:hl 10s ease-in-out infinite both}
+.q1{animation-delay:0s}.q2{animation-delay:-8s}.q3{animation-delay:-6s}.q4{animation-delay:-4s}.q5{animation-delay:-2s}
+@media (prefers-reduced-motion:reduce){.hl,.ring,.node,.wire::after{animation:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Space Grotesk', system-ui, sans-serif; color: #F3EDE1; background: #2A2A2A; overflow: hidden">
+  <div class="lt" style="background: #F3EDE1; color: #121212"><nav style="max-width: 1360px; margin: 0 auto; padding: 24px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid rgba(18,18,18,.1)">
+    <a href="#" aria-label="Schedic Studio home"><img src="../public/brand/logo-on-light.svg" alt="Schedic Studio" style="height: 32px; width: auto; display: block"></a>
+    <div class="mid" style="display: flex; gap: 36px; font-size: 14px; font-weight: 500"><a href="#">Services</a><a href="#">Our Approach</a><a href="#">Work</a><a href="#">About</a><a href="#">Contact</a></div>
+    <a href="#" style="padding: 11px 20px; border-radius: 999px; border: 1px solid #B4470A; color: #B4470A; font-size: 14px; font-weight: 600">Let's Talk</a>
+  </nav>
+
+  <section class="split" style="max-width: 1360px; margin: 0 auto; padding: 40px 40px 80px; display: flex; align-items: center; gap: 24px; min-height: 760px">
+    <div style="flex: 1; min-width: 0">
+      <p class="a1" style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: .2em; color: rgba(18,18,18,.55)">MISSION 01 / 51.50° N, 0.12° W / LONDON</p>
+      <h1 class="a2 h1" style="margin: 28px 0 0; font-family: Michroma, sans-serif; font-size: 50px; line-height: 1.18; font-weight: 400; letter-spacing: .01em; text-transform: uppercase">Technology that moves your business <span style="color: #B4470A">forward.</span></h1>
+      <p class="a3" style="margin: 28px 0 0; max-width: 470px; font-size: 18px; font-weight: 300; line-height: 1.65; color: rgba(18,18,18,.66)">Everything your business runs on, in one orbit. We build digital experiences, streamline operations and connect the tools that help ambitious businesses grow.</p>
+      <div class="a3" style="margin-top: 36px; display: flex; gap: 12px; flex-wrap: wrap">
+        <a href="#" style="padding: 17px 28px; border-radius: 999px; background: #FF6B1A; color: #121212; font-size: 16px; font-weight: 600">Explore Our Services</a>
+        <a href="#" style="padding: 17px 28px; border-radius: 999px; border: 1px solid rgba(18,18,18,.28); font-size: 16px; font-weight: 600">Let's Talk</a>
+      </div>
+    </div>
+    <div style="flex: 1; min-width: 0; display: flex; justify-content: center">
+      <div class="orb" aria-label="Five services orbiting the Schedic Studio symbol" role="img" style="position: relative; width: 640px; height: 640px">
+        <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(18,18,18,.08)"></div>
+        <div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: rgba(18,18,18,.08)"></div>
+        <div class="ring r1" style="width: 620px; height: 620px; margin: -310px 0 0 -310px">
+          <span aria-hidden="true" style="position: absolute; left: 100%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #FF6B1A"></span>
+          <div class="node"><span class="hl q1" style="padding: 9px 14px; font-size: 13px; font-weight: 600">Website</span></div>
+          <div class="node" style="top: 100%"><span class="hl q5" style="padding: 9px 14px; font-size: 13px; font-weight: 600">SOPs</span></div>
+        </div>
+        <div class="ring r2" style="width: 450px; height: 450px; margin: -225px 0 0 -225px; border-style: dashed">
+          <span aria-hidden="true" style="position: absolute; left: 0; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: #121212"></span>
+          <div class="node"><span class="hl q3" style="padding: 9px 14px; font-size: 13px; font-weight: 600">Integrations</span></div>
+          <div class="node" style="top: 100%"><span class="hl q2" style="padding: 9px 14px; font-size: 13px; font-weight: 600">Shopify</span></div>
+        </div>
+        <div class="ring r3" style="width: 280px; height: 280px; margin: -140px 0 0 -140px">
+          <div class="node"><span class="hl q4" style="padding: 9px 14px; font-size: 13px; font-weight: 600">Dashboards</span></div>
+        </div>
+        <img src="../public/brand/symbol-on-light.svg" alt="" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; height: 104px; width: auto; transform: translate(-50%, -50%)">
+        <span aria-hidden="true" style="position: absolute; left: 8px; top: 8px; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: .18em; color: rgba(18,18,18,.4)">SYS.01</span>
+        <span aria-hidden="true" style="position: absolute; right: 8px; bottom: 8px; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: .18em; color: rgba(18,18,18,.4)">5 SERVICES / 1 PARTNER</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+  <section style="background: #2A2A2A; color: #F3EDE1; padding: 128px 40px">
+    <div style="max-width: 1280px; margin: 0 auto">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap">
+        <div>
+          <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: .2em; color: #FF6B1A">SERVICES / 05</p>
+          <h2 style="margin: 20px 0 0; max-width: 760px; font-family: Michroma, sans-serif; font-size: 40px; line-height: 1.2; font-weight: 400; text-transform: uppercase">Everything your business needs to work smarter.</h2>
+        </div>
+        <a href="#" style="color: #F3EDE1; font-size: 15px; font-weight: 600; border-bottom: 2px solid #B4470A; padding-bottom: 4px">All services</a>
+      </div>
+      <div class="svc" style="margin-top: 64px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px">
+        <article class="cd" style="grid-column: span 3; background: #333333; border-radius: 24px; padding: 36px; border: 1px solid rgba(243,237,225,.08)">
+          <div style="display: flex; justify-content: space-between; align-items: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FF6B1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: rgba(243,237,225,.5)">/01</span></div>
+          <h3 style="margin: 40px 0 0; font-family: Michroma, sans-serif; font-size: 18px; font-weight: 400; text-transform: uppercase; line-height: 1.35">Website Design &amp; Development</h3>
+          <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: rgba(243,237,225,.7)">Beautiful, high-performing websites that turn visitors into enquiries and sales.</p>
+        </article>
+        <article class="cd" style="grid-column: span 3; background: #333333; border-radius: 24px; padding: 36px; border: 1px solid rgba(243,237,225,.08)">
+          <div style="display: flex; justify-content: space-between; align-items: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FF6B1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: rgba(243,237,225,.5)">/02</span></div>
+          <h3 style="margin: 40px 0 0; font-family: Michroma, sans-serif; font-size: 18px; font-weight: 400; text-transform: uppercase; line-height: 1.35">Shopify Development &amp; Management</h3>
+          <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: rgba(243,237,225,.7)">Launch, improve and manage stores that deliver exceptional shopping experiences.</p>
+        </article>
+        <article class="cd" style="grid-column: span 2; background: #F3EDE1; color: #121212; border-radius: 24px; padding: 32px">
+          <div style="display: flex; justify-content: space-between; align-items: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B4470A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: rgba(18,18,18,.55)">/03</span></div>
+          <h3 style="margin: 36px 0 0; font-family: Michroma, sans-serif; font-size: 16px; font-weight: 400; text-transform: uppercase; line-height: 1.4">Custom Dashboards</h3>
+          <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.68)">Clear, actionable insight from your business data.</p>
+        </article>
+        <article class="cd" style="grid-column: span 2; background: #F3EDE1; color: #121212; border-radius: 24px; padding: 32px">
+          <div style="display: flex; justify-content: space-between; align-items: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B4470A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: rgba(18,18,18,.55)">/04</span></div>
+          <h3 style="margin: 36px 0 0; font-family: Michroma, sans-serif; font-size: 16px; font-weight: 400; text-transform: uppercase; line-height: 1.4">Integration &amp; Automation</h3>
+          <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.68)">Less manual work. No disconnected systems.</p>
+        </article>
+        <article class="cd" style="grid-column: span 2; background: #F3EDE1; color: #121212; border-radius: 24px; padding: 32px">
+          <div style="display: flex; justify-content: space-between; align-items: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B4470A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/></svg><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: rgba(18,18,18,.55)">/05</span></div>
+          <h3 style="margin: 36px 0 0; font-family: Michroma, sans-serif; font-size: 16px; font-weight: 400; text-transform: uppercase; line-height: 1.4">SOPs &amp; Processes</h3>
+          <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.68)">Consistent, scalable operations your team can follow.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="lt" style="background: #F3EDE1; color: #121212; padding: 128px 40px">
+    <div style="max-width: 1280px; margin: 0 auto">
+      <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: .2em; color: #B4470A">THE BIGGER PICTURE</p>
+      <h2 style="margin: 20px 0 0; max-width: 900px; font-family: Michroma, sans-serif; font-size: 40px; line-height: 1.2; font-weight: 400; text-transform: uppercase">More than technology. A better way to run your business.</h2>
+      <div class="flow" style="margin-top: 72px; display: flex; align-items: center">
+        <div style="flex: none"><span class="hl q1" style="padding: 16px 22px; font-size: 15px; font-weight: 600">Website</span></div>
+        <div class="wire" style="flex: 1; height: 1px; background: rgba(18,18,18,.25)"></div>
+        <div style="flex: none"><span class="hl q2" style="padding: 16px 22px; font-size: 15px; font-weight: 600">Shopify</span></div>
+        <div class="wire" style="flex: 1; height: 1px; background: rgba(18,18,18,.25)"></div>
+        <div style="flex: none"><span class="hl q3" style="padding: 16px 22px; font-size: 15px; font-weight: 600">Integrations</span></div>
+        <div class="wire" style="flex: 1; height: 1px; background: rgba(18,18,18,.25)"></div>
+        <div style="flex: none"><span class="hl q4" style="padding: 16px 22px; font-size: 15px; font-weight: 600">Dashboards</span></div>
+        <div class="wire" style="flex: 1; height: 1px; background: rgba(18,18,18,.25)"></div>
+        <div style="flex: none"><span class="hl q5" style="padding: 16px 22px; font-size: 15px; font-weight: 600">SOPs</span></div>
+      </div>
+    </div>
+  </section>
+  <section style="border-top: 1px solid rgba(18,18,18,.1); background: #FF6B1A; color: #121212">
+    <div class="four" style="max-width: 1360px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+      <div class="pt" style="padding: 48px 40px; border-right: 1px solid rgba(18,18,18,.1)"><div style="font-family: 'Space Mono', monospace; font-size: 12px; color: #121212">/01</div><div style="margin-top: 40px; font-family: Michroma, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; line-height: 1.4">One Technology Partner</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.6)">Digital and operational services under one roof.</p></div>
+      <div class="pt" style="padding: 48px 40px; border-right: 1px solid rgba(18,18,18,.1)"><div style="font-family: 'Space Mono', monospace; font-size: 12px; color: #121212">/02</div><div style="margin-top: 40px; font-family: Michroma, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; line-height: 1.4">Solutions That Connect</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.6)">Website, software, data and processes working together.</p></div>
+      <div class="pt" style="padding: 48px 40px; border-right: 1px solid rgba(18,18,18,.1)"><div style="font-family: 'Space Mono', monospace; font-size: 12px; color: #121212">/03</div><div style="margin-top: 40px; font-family: Michroma, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; line-height: 1.4">Built to Scale</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.6)">Systems designed to support business growth.</p></div>
+      <div class="pt" style="padding: 48px 40px"><div style="font-family: 'Space Mono', monospace; font-size: 12px; color: #121212">/04</div><div style="margin-top: 40px; font-family: Michroma, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; line-height: 1.4">Practical, Not Complicated</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: rgba(18,18,18,.6)">Solutions that make everyday operations easier.</p></div>
+    </div>
+  </section>
+
+  <section class="lt" style="background: #F3EDE1; color: #121212; padding: 128px 40px">
+    <div style="max-width: 1280px; margin: 0 auto">
+      <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: .2em; color: #B4470A">OUR PROCESS</p>
+      <div class="steps" style="margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 2px solid #121212">
+        <div style="padding: 32px 28px 0 0"><div style="font-family: Michroma, sans-serif; font-size: 44px; color: #B4470A">01</div><div style="margin-top: 24px; font-family: Michroma, sans-serif; font-size: 15px; text-transform: uppercase">Discover</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #4a4642">Understand your business, challenges, goals and existing systems.</p></div>
+        <div style="padding: 32px 28px 0 0"><div style="font-family: Michroma, sans-serif; font-size: 44px; color: #B4470A">02</div><div style="margin-top: 24px; font-family: Michroma, sans-serif; font-size: 15px; text-transform: uppercase">Strategise</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #4a4642">Identify opportunities and create a practical roadmap.</p></div>
+        <div style="padding: 32px 28px 0 0"><div style="font-family: Michroma, sans-serif; font-size: 44px; color: #B4470A">03</div><div style="margin-top: 24px; font-family: Michroma, sans-serif; font-size: 15px; text-transform: uppercase">Build &amp; Integrate</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #4a4642">Websites, platforms, integrations, dashboards and documented processes.</p></div>
+        <div style="padding: 32px 0 0"><div style="font-family: Michroma, sans-serif; font-size: 44px; color: #B4470A">04</div><div style="margin-top: 24px; font-family: Michroma, sans-serif; font-size: 15px; text-transform: uppercase">Optimise &amp; Support</div><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #4a4642">Continuous improvement and ongoing support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #2A2A2A; padding: 140px 40px; text-align: center">
+    <img src="../public/brand/symbol-on-dark.svg" alt="" aria-hidden="true" style="height: 64px; width: auto">
+    <h2 style="margin: 32px auto 0; max-width: 980px; font-family: Michroma, sans-serif; font-size: 40px; line-height: 1.25; font-weight: 400; text-transform: uppercase">Your business has potential. Let's build the systems to <span style="color: #FF6B1A">unlock it.</span></h2>
+    <p style="margin: 24px auto 0; max-width: 620px; font-size: 17px; line-height: 1.65; color: rgba(243,237,225,.66)">Whether you need a new website, a better Shopify experience, connected software, powerful dashboards, or more structured operations, let's make it happen.</p>
+    <div style="margin-top: 36px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap">
+      <a href="#" style="padding: 17px 28px; border-radius: 999px; background: #FF6B1A; color: #121212; font-size: 16px; font-weight: 600">Start a Project</a>
+      <a href="#" style="padding: 17px 28px; border-radius: 999px; border: 1px solid rgba(243,237,225,.28); font-size: 16px; font-weight: 600">Get in Touch</a>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
